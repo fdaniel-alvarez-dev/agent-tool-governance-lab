@@ -54,8 +54,8 @@ See:
 - [docs/threat-model.md](docs/threat-model.md)
 - [docs/tool-permission-matrix.md](docs/tool-permission-matrix.md)
 
-## Article-use guidance
+## Publication guidance
 
-Use this repo to validate technical statements in the article. The article text may be AI-authored
-under the updated Andela rules provided by the author, but the human reviewer should still verify
-accuracy, tone, code snippets, and final submission formatting before sending.
+Use this repository to validate technical statements, code snippets, and diagrams before publishing
+or referencing the implementation. A human reviewer should verify accuracy, tone, and final
+formatting before external use.

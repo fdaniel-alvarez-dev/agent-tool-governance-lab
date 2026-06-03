@@ -1,0 +1,14 @@
+{
+  "tool_call": {
+    "request_id": "req-approval-001",
+    "user_id": "user-789",
+    "user_role": "operator",
+    "tool_name": "restart_worker_request",
+    "arguments": {
+      "worker_id": "worker-17",
+      "change_ticket": "CHG-1002"
+    },
+    "reason": "Operator requests a worker restart without approval."
+  }
+}
+

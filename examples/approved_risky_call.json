@@ -1,0 +1,24 @@
+{
+  "tool_call": {
+    "request_id": "req-approved-001",
+    "user_id": "user-789",
+    "user_role": "operator",
+    "tool_name": "restart_worker_request",
+    "approval_id": "appr-001",
+    "arguments": {
+      "worker_id": "worker-17",
+      "change_ticket": "CHG-1002"
+    },
+    "reason": "Operator requests a worker restart with approval."
+  },
+  "approvals": [
+    {
+      "approval_id": "appr-001",
+      "request_id": "req-approved-001",
+      "approver_id": "lead-001",
+      "status": "approved",
+      "reason": "Approved in this deterministic fixture."
+    }
+  ]
+}
+

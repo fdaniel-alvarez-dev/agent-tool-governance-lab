@@ -1,0 +1,14 @@
+{
+  "tool_call": {
+    "request_id": "req-read-001",
+    "user_id": "user-123",
+    "user_role": "viewer",
+    "tool_name": "read_logs",
+    "arguments": {
+      "service": "api",
+      "limit": 5
+    },
+    "reason": "Investigate a support ticket with read-only log access."
+  }
+}
+

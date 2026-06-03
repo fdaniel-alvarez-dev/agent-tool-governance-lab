@@ -7,6 +7,5 @@
 | `deploy_request` | `deploy:request` | `risky` | No | No | Yes | Required |
 | `delete_user` | `user:delete` | `destructive` | No | No | No | Blocked in lab |
 
-The matrix is intentionally conservative. It exists to support an article about permission
-boundaries, not to model a full enterprise authorization system.
-
+The matrix is intentionally conservative. It documents permission boundaries for the reference
+implementation; it is not a full enterprise authorization system.

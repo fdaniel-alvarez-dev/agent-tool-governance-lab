@@ -30,6 +30,5 @@
 
 ## Editorial note
 
-Any article claim beyond these controls should be backed by official documentation, runnable code,
+Any external claim beyond these controls should be backed by official documentation, runnable code,
 or the reviewer's own verifiable experience before publication.
-

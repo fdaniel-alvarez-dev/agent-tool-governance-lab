@@ -1,4 +1,4 @@
-"""Tool-call governance lab for deterministic article support."""
+"""Tool-call governance lab with deterministic offline fixtures."""
 
 from agent_tool_governance_lab.approval_gate import ApprovalGate
 from agent_tool_governance_lab.audit_log import AuditLog
@@ -17,4 +17,3 @@ __all__ = [
     "ToolRegistry",
     "build_default_registry",
 ]
-

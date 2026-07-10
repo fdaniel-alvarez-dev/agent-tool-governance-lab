@@ -5,13 +5,14 @@ Production-ready offline reference repository for:
 **When AI Agents Need Permission Boundaries: Designing Tool-Calling Governance Before Production**
 
 This repository demonstrates one architecture pattern: every agent tool request passes through a
-registry, schema validation, role/scope policy, risk classification, approval handling, and
-audit logging before any mock executor runs.
+a trusted registry, static risk policy, role/scope authorization, strict argument validation,
+approval handling, and audit logging before any mock executor runs.
 
 ## What this proves
 
+- Static policy blocks disabled destructive tools before caller-controlled payloads are processed.
+- Role and scope policy blocks unauthorized tool calls before argument validation.
 - Tool schemas reject malformed arguments before execution.
-- Role and scope policy blocks unauthorized tool calls.
 - Risky actions require explicit approval before execution.
 - Every decision is audit logged with request, user, tool, decision, and outcome.
 
@@ -46,7 +47,7 @@ python -m agent_tool_governance_lab.demo_agent --scenario examples/approved_risk
 
 ## Architecture
 
-`Agent request -> Tool registry -> Schema validation -> Role/scope policy -> Risk policy -> Approval gate -> Mock executor -> Audit log`
+`Agent request -> Trusted tool registry -> Static risk policy -> Role/scope authorization -> Strict argument validation -> Approval gate -> Mock executor -> Audit log`
 
 See:
 

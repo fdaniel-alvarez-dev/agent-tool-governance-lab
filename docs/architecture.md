@@ -4,10 +4,10 @@ This lab demonstrates a bounded policy wrapper for AI agent tool calls.
 
 ```text
 Agent request
-  -> ToolRegistry lookup
-  -> Argument schema validation
-  -> Role/scope policy check
-  -> Risk classification
+  -> Trusted ToolRegistry lookup and risk metadata
+  -> Static risk policy check
+  -> Role/scope authorization
+  -> Strict argument validation
   -> ApprovalGate check
   -> Mock executor
   -> AuditLog record
@@ -25,6 +25,7 @@ Agent request
 
 - Tool descriptions are not treated as authorization. Authorization is enforced by role/scope policy.
 - Risk is owned by the registered tool spec, not by model-supplied text.
+- Disabled destructive tools and unauthorized roles are rejected before payload validation.
 - Destructive tools are disabled in this lab even if registered, to prove a hard stop path.
 - The executor is a deterministic mock and cannot reach external systems.
 
